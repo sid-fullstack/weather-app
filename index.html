@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Information App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Weather App</h1>
+        <p class="subtitle">Check the weather of any city</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message" aria-live="polite"></p>
+
+        <div class="weather-card" id="weatherCard" hidden>
+
+            <h2 id="cityName">City</h2>
+            <p id="weatherIcon" class="weather-icon">☀️</p>
+
+            <h3 id="temperature">--°C</h3>
+            <p id="description">Weather condition</p>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="windSpeed">-- km/h</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
